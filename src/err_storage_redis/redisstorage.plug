@@ -4,3 +4,9 @@ Module = redisstorage
 
 [Documentation]
 Description = This is the storage plugin for Redis.
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
